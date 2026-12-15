@@ -73,7 +73,7 @@ Voorgestelde structuur:
 
 ```
 ~/Vibe-coding/
-├── 00-cursus/             ← cursusmateriaal Syntra
+├── 00-cursus/             ← cursusmateriaal
 ├── 01-hoofdproject/       ← jouw eigen project
 │   ├── prd.md
 │   ├── briefing.md
