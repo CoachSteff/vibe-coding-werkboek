@@ -78,7 +78,7 @@ The workbook is licensed under [Creative Commons Attribution 4.0 International](
 
 **Suggested credit:**
 
-> "Vibe Coding Werkboek" by Steff Vanhaverbeke (CS Workx) is licensed under CC BY 4.0.
+> "Vibe Coding Werkboek" by Steff Vanhaverbeke is licensed under CC BY 4.0.
 > https://github.com/CoachSteff/vibe-coding-werkboek
 
 ## Contributing
